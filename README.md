@@ -1,4 +1,4 @@
-# Lakshya Varshney
+![Lakshya Varshney — RF Hardware, Formal Verification & Local-First AI](assets/banner.gif)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lakshyavarshney.vercel.app-111827?style=flat)](https://lakshyavarshney.vercel.app/)
 [![ganitFlow](https://img.shields.io/badge/ganitFlow-v1.2.0-0284c7?logo=vercel&logoColor=white)](https://ganitflow.vercel.app/)
