@@ -3,7 +3,7 @@
 # Lakshya Varshney
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lakshyavarshney.vercel.app-111827?style=flat)](https://lakshyavarshney.vercel.app/)
-[![ganitFlow](https://img.shields.io/badge/ganitFlow-v1.2.0-0284c7?logo=vercel&logoColor=white)](https://ganitflow.vercel.app/)
+[![ganitFlow](https://img.shields.io/badge/ganitFlow-v1.2.1-0284c7?logo=vercel&logoColor=white)](https://ganitflow.vercel.app/)
 [![Aakh Live](https://img.shields.io/badge/Aakh-v1.5.0-2ea44f?logo=githubpages&logoColor=white)](https://lakshyav-rshney.github.io/aakh/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn--lakshya--varshney-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-lakshya-varshney/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7688--1091-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7688-1091)
@@ -16,7 +16,7 @@ Sophomore in Electronics and Telecommunication Engineering (E&TC) at **COEP Tech
 
 | Project | Domain | Summary & Verification | Links |
 |---|---|---|---|
-| **ganitFlow** (`v1.2.0`) | Local AI / Verification | Textbook-grounded studio converting STEM prompts, PDFs (`PyMuPDF`), and whiteboard photos (`RapidOCR`) into SymPy/AST-verified Manim explainers in EN, HI, MR, and TA (`-14 LUFS`, offline PWA + 3 Windows `.exe` editions). | [Repository](https://github.com/lakshyaV-rshney/ganitFlow) · [Live Site](https://ganitflow.vercel.app/) · [Docs](https://ganitflow.vercel.app/docs) |
+| **ganitFlow** (`v1.2.1`) | Local AI / Verification | Textbook-grounded studio converting STEM prompts, PDFs (`PyMuPDF`), and whiteboard photos (`RapidOCR`) into SymPy/AST-verified Manim explainers in EN, HI, MR, and TA (`-14 LUFS`, offline PWA + Windows `.exe` editions + Linux installer with `SHA-256` provenance). | [Repository](https://github.com/lakshyaV-rshney/ganitFlow) · [Live Site](https://ganitflow.vercel.app/) · [Docs](https://ganitflow.vercel.app/docs) |
 | **Aakh** (`v1.5.0`) | Automation / PWA | Nightly GitHub Actions pipeline (`00:22 UTC`), dynamic Groq model discovery, `-14 LUFS` Gemini TTS + `edge-tts` audio briefings, offline service worker (`sw.js`), `183 KB` Android WebAPK, and `unittest` CI. | [Repository](https://github.com/lakshyaV-rshney/aakh) · [Live](https://lakshyav-rshney.github.io/aakh/) |
 | **small-machine-zoo** | Formal Methods (Lean 4) | Formalized and type-checked `URTM.Univ.FinalMerge.exists_urtm_9_26` (`(9, 27) -> (9, 26)` symbol merge) in Lean `v4.31.0` using only standard axioms; independently verified in Lean. | [PR #1](https://github.com/yokoyama-lab/small-machine-zoo/pull/1) · [Fork](https://github.com/lakshyaV-rshney/small-machine-zoo) |
 | **Syracuse Transducers** | Theoretical CS / Lean 4 | Autonomous 5-state Turing transducer computing iterated Syracuse dynamics across concurrent binary trajectory vectors with collision-free tape invariants and Lean 4 proofs. | [Repository](https://github.com/lakshyaV-rshney/syracuse-turing-vectorised) · [Research](https://lakshyavarshney.vercel.app/research) |
