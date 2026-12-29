@@ -39,3 +39,9 @@ Sophomore in Electronics and Telecommunication Engineering (E&TC) at **COEP Tech
 ---
 
 [Portfolio](https://lakshyavarshney.vercel.app/) | [ganitFlow](https://ganitflow.vercel.app/) | [Aakh Dashboard](https://lakshyav-rshney.github.io/aakh/) | [LinkedIn](https://www.linkedin.com/in/-lakshya-varshney/) | [ORCID](https://orcid.org/0009-0004-7688-1091)
+
+---
+
+### Quick Share
+
+![Scan to open GitHub Profile](QR.png)
